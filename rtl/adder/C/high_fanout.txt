@@ -1,0 +1,31 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2023.1 (lin64) Build 3865809 Sun May  7 15:04:56 MDT 2023
+| Date         : Wed Dec  2 05:37:31 2026
+| Host         : n02-hera.olympus.ece.tamu.edu running 64-bit Red Hat Enterprise Linux release 8.10 (Ootpa)
+| Command      : report_high_fanout_nets -file /home/grads/s/sanjaysampath/ai_chip_design/Timing-Feedback-in-AI-Driven-RTL-Optimization/C/adder/high_fanout.txt -format text -name high_fanout_nets_1 -timing
+| Design       : adder
+| Device       : xc7a100t
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+High Fan-out Nets Information
+
+1. Summary
+----------
+
++------------+--------+-------------+-----------------+-----------------+
+| Net Name   | Fanout | Driver Type | Worst Slack(ns) | Worst Delay(ns) |
++------------+--------+-------------+-----------------+-----------------+
+| a_IBUF[0]  |      2 | IBUF        |           5.378 |           4.272 |
+| a_IBUF[10] |      2 | IBUF        |           5.715 |           4.133 |
+| a_IBUF[11] |      2 | IBUF        |           6.152 |           3.806 |
+| a_IBUF[12] |      2 | IBUF        |           5.652 |           4.206 |
+| a_IBUF[13] |      2 | IBUF        |           5.922 |           3.979 |
+| a_IBUF[14] |      2 | IBUF        |           6.097 |           3.990 |
+| a_IBUF[15] |      2 | IBUF        |           6.058 |           3.896 |
+| a_IBUF[16] |      2 | IBUF        |           6.283 |           3.730 |
+| a_IBUF[17] |      2 | IBUF        |           6.142 |           3.812 |
+| a_IBUF[18] |      2 | IBUF        |           6.179 |           3.900 |
++------------+--------+-------------+-----------------+-----------------+
+
+
