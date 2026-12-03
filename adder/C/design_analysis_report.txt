@@ -1,0 +1,67 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2023.1 (lin64) Build 3865809 Sun May  7 15:04:56 MDT 2023
+| Date         : Wed Dec  2 05:39:28 2026
+| Host         : n02-hera.olympus.ece.tamu.edu running 64-bit Red Hat Enterprise Linux release 8.10 (Ootpa)
+| Command      : report_design_analysis -timing -setup -max_paths 10 -congestion -name design_analysis_1 -file /home/grads/s/sanjaysampath/ai_chip_design/Timing-Feedback-in-AI-Driven-RTL-Optimization/C/adder/design_analysis_report.txt
+| Design       : adder
+| Device       : xc7a100t
+| Design State : Routed
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Report Design Analysis
+
+Table of Contents
+-----------------
+1. Setup Path Characteristics 1-10
+2. Placer Final Level Congestion Reporting
+3. Initial Estimated Router Congestion Reporting
+4. SLR Net Crossing Reporting
+
+1. Setup Path Characteristics 1-10
+----------------------------------
+
++----------+-------------+------------+-------------+------------+------------+-------+-------------------+--------------------+-------------------+--------------+--------+-------------------------+-------------------+-----------------+-----------+---------------+--------------+------------------+---------------+---------+-------------+------------+------------+---------------------------+-------------------------+-----------------+---------------+
+|   Paths  | Requirement | Path Delay | Logic Delay |  Net Delay | Clock Skew | Slack | Clock Uncertainty | Clock Relationship | Clock Delay Group | Logic Levels | Routes |       Logical Path      | Start Point Clock | End Point Clock | DSP Block | RAM Registers | IO Crossings | Config Crossings | SLR Crossings | PBlocks | High Fanout | Dont Touch | Mark Debug | Start Point Pin Primitive | End Point Pin Primitive | Start Point Pin | End Point Pin |
++----------+-------------+------------+-------------+------------+------------+-------+-------------------+--------------------+-------------------+--------------+--------+-------------------------+-------------------+-----------------+-----------+---------------+--------------+------------------+---------------+---------+-------------+------------+------------+---------------------------+-------------------------+-----------------+---------------+
+| Path #1  | 10.000      | 4.905      | 2.614(54%)  | 2.291(46%) | -3.727     | 0.332 | 0.035             | Safely Timed       | Same Clock        | 1            | 1      | FDRE/C-(1)-OBUF/sum[4]  | clk               | clk             | None      | None-None     | 3            | 0                | 0             | 0       | 1           | 0          | 0          | FDRE/C                    | sum[4]                  | sum_reg[4]/C    | sum[4]        |
+| Path #2  | 10.000      | 4.889      | 2.611(54%)  | 2.278(46%) | -3.727     | 0.348 | 0.035             | Safely Timed       | Same Clock        | 1            | 1      | FDRE/C-(1)-OBUF/sum[3]  | clk               | clk             | None      | None-None     | 3            | 0                | 0             | 0       | 1           | 0          | 0          | FDRE/C                    | sum[3]                  | sum_reg[3]/C    | sum[3]        |
+| Path #3  | 10.000      | 4.844      | 2.632(55%)  | 2.213(45%) | -3.727     | 0.393 | 0.035             | Safely Timed       | Same Clock        | 1            | 1      | FDRE/C-(1)-OBUF/sum[2]  | clk               | clk             | None      | None-None     | 3            | 0                | 0             | 0       | 1           | 0          | 0          | FDRE/C                    | sum[2]                  | sum_reg[2]/C    | sum[2]        |
+| Path #4  | 10.000      | 4.840      | 2.634(55%)  | 2.205(45%) | -3.727     | 0.398 | 0.035             | Safely Timed       | Same Clock        | 1            | 1      | FDRE/C-(1)-OBUF/sum[1]  | clk               | clk             | None      | None-None     | 3            | 0                | 0             | 0       | 1           | 0          | 0          | FDRE/C                    | sum[1]                  | sum_reg[1]/C    | sum[1]        |
+| Path #5  | 10.000      | 4.775      | 2.610(55%)  | 2.165(45%) | -3.727     | 0.462 | 0.035             | Safely Timed       | Same Clock        | 1            | 1      | FDRE/C-(1)-OBUF/sum[6]  | clk               | clk             | None      | None-None     | 3            | 0                | 0             | 0       | 1           | 0          | 0          | FDRE/C                    | sum[6]                  | sum_reg[6]/C    | sum[6]        |
+| Path #6  | 10.000      | 4.751      | 2.618(56%)  | 2.133(44%) | -3.728     | 0.485 | 0.035             | Safely Timed       | Same Clock        | 1            | 1      | FDRE/C-(1)-OBUF/sum[12] | clk               | clk             | None      | None-None     | 3            | 0                | 0             | 0       | 1           | 0          | 0          | FDRE/C                    | sum[12]                 | sum_reg[12]/C   | sum[12]       |
+| Path #7  | 10.000      | 4.750      | 2.636(56%)  | 2.115(44%) | -3.728     | 0.486 | 0.035             | Safely Timed       | Same Clock        | 1            | 1      | FDRE/C-(1)-OBUF/sum[10] | clk               | clk             | None      | None-None     | 3            | 0                | 0             | 0       | 1           | 0          | 0          | FDRE/C                    | sum[10]                 | sum_reg[10]/C   | sum[10]       |
+| Path #8  | 10.000      | 4.771      | 2.624(55%)  | 2.148(45%) | -3.707     | 0.487 | 0.035             | Safely Timed       | Same Clock        | 1            | 1      | FDRE/C-(1)-OBUF/sum[62] | clk               | clk             | None      | None-None     | 3            | 0                | 0             | 0       | 1           | 0          | 0          | FDRE/C                    | sum[62]                 | sum_reg[62]/C   | sum[62]       |
+| Path #9  | 10.000      | 4.740      | 2.622(56%)  | 2.118(44%) | -3.728     | 0.496 | 0.035             | Safely Timed       | Same Clock        | 1            | 1      | FDRE/C-(1)-OBUF/sum[11] | clk               | clk             | None      | None-None     | 3            | 0                | 0             | 0       | 1           | 0          | 0          | FDRE/C                    | sum[11]                 | sum_reg[11]/C   | sum[11]       |
+| Path #10 | 10.000      | 4.726      | 2.613(56%)  | 2.114(44%) | -3.727     | 0.511 | 0.035             | Safely Timed       | Same Clock        | 1            | 1      | FDRE/C-(1)-OBUF/sum[0]  | clk               | clk             | None      | None-None     | 3            | 0                | 0             | 0       | 1           | 0          | 0          | FDRE/C                    | sum[0]                  | sum_reg[0]/C    | sum[0]        |
++----------+-------------+------------+-------------+------------+------------+-------+-------------------+--------------------+-------------------+--------------+--------+-------------------------+-------------------+-----------------+-----------+---------------+--------------+------------------+---------------+---------+-------------+------------+------------+---------------------------+-------------------------+-----------------+---------------+
+* Bounding box calculated as % of dimensions for the target device (244, 400)
+
+
+2. Placer Final Level Congestion Reporting
+------------------------------------------
+
++-----------+------+-------+------------+--------+---------------+---------------+-----+--------+------+------+------+-----+-------+-----+------------+
+| Direction | Type | Level | Congestion | Window | Combined LUTs | Avg LUT Input | LUT | LUTRAM | Flop | MUXF | RAMB | DSP | CARRY | SRL | Cell Names |
++-----------+------+-------+------------+--------+---------------+---------------+-----+--------+------+------+------+-----+-------+-----+------------+
+* No congestion windows are found above level 5
+
+
+3. Initial Estimated Router Congestion Reporting
+------------------------------------------------
+
++-----------+------+-------+------------------+--------+---------------+---------------+-----+--------+------+------+------+-----+-------+-----+------------+
+| Direction | Type | Level | Percentage Tiles | Window | Combined LUTs | Avg LUT Input | LUT | LUTRAM | Flop | MUXF | RAMB | DSP | CARRY | SRL | Cell Names |
++-----------+------+-------+------------------+--------+---------------+---------------+-----+--------+------+------+------+-----+-------+-----+------------+
+* No initial estimated congestion windows are found above level 5
+
+
+4. SLR Net Crossing Reporting
+-----------------------------
+
++------------+-----------------------------+
+| Cell Names | Number of Nets crossing SLR |
++------------+-----------------------------+
+* The current part is not an SSI device
+
+
