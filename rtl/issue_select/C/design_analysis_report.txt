@@ -1,0 +1,68 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2023.1 (lin64) Build 3865809 Sun May  7 15:04:56 MDT 2023
+| Date         : Fri Dec 11 01:01:45 2026
+| Host         : n01-zeus.olympus.ece.tamu.edu running 64-bit Red Hat Enterprise Linux release 8.10 (Ootpa)
+| Command      : report_design_analysis -timing -setup -max_paths 10 -congestion -name design_analysis_1 -file /home/grads/s/sanjaysampath/ai_chip_design/Timing-Feedback-in-AI-Driven-RTL-Optimization/rtl/issue_select/C/design_analysis_report.txt
+| Design       : issue_select
+| Device       : xc7a100t
+| Design State : Routed
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Report Design Analysis
+
+Table of Contents
+-----------------
+1. Setup Path Characteristics 1-10
+2. Placer Final Level Congestion Reporting
+3. Initial Estimated Router Congestion Reporting
+4. SLR Net Crossing Reporting
+
+1. Setup Path Characteristics 1-10
+----------------------------------
+
++----------+-------------+------------+-------------+------------+------------+-------+-------------------+--------------------+-------------------+--------------+--------+-------------------------+-------------------+-----------------+-----------+---------------+--------------+------------------+---------------+---------+-------------+------------+------------+---------------------------+-------------------------+------------------------+------------------+
+|   Paths  | Requirement | Path Delay | Logic Delay |  Net Delay | Clock Skew | Slack | Clock Uncertainty | Clock Relationship | Clock Delay Group | Logic Levels | Routes |       Logical Path      | Start Point Clock | End Point Clock | DSP Block | RAM Registers | IO Crossings | Config Crossings | SLR Crossings | PBlocks | High Fanout | Dont Touch | Mark Debug | Start Point Pin Primitive | End Point Pin Primitive |     Start Point Pin    |   End Point Pin  |
++----------+-------------+------------+-------------+------------+------------+-------+-------------------+--------------------+-------------------+--------------+--------+-------------------------+-------------------+-----------------+-----------+---------------+--------------+------------------+---------------+---------+-------------+------------+------------+---------------------------+-------------------------+------------------------+------------------+
+| Path #1  | 5.000       | 1.097      | 0.393(36%)  | 0.704(64%) | -0.704     | 2.664 | 0.035             | Safely Timed       | Same Clock        | 0            | NA     | FDRE/C/issue_dst_tag[0] | clk               | clk             | None      | None-None     | 0            | 0                | 0             | 0       | 0           | 0          | 0          | FDRE/C                    | issue_dst_tag[0]        | issue_dst_tag_reg[0]/C | issue_dst_tag[0] |
+| Path #2  | 5.000       | 1.097      | 0.393(36%)  | 0.704(64%) | -0.704     | 2.664 | 0.035             | Safely Timed       | Same Clock        | 0            | NA     | FDRE/C/issue_dst_tag[1] | clk               | clk             | None      | None-None     | 0            | 0                | 0             | 0       | 0           | 0          | 0          | FDRE/C                    | issue_dst_tag[1]        | issue_dst_tag_reg[1]/C | issue_dst_tag[1] |
+| Path #3  | 5.000       | 1.097      | 0.393(36%)  | 0.704(64%) | -0.704     | 2.664 | 0.035             | Safely Timed       | Same Clock        | 0            | NA     | FDRE/C/issue_dst_tag[2] | clk               | clk             | None      | None-None     | 0            | 0                | 0             | 0       | 0           | 0          | 0          | FDRE/C                    | issue_dst_tag[2]        | issue_dst_tag_reg[2]/C | issue_dst_tag[2] |
+| Path #4  | 5.000       | 1.097      | 0.393(36%)  | 0.704(64%) | -0.704     | 2.664 | 0.035             | Safely Timed       | Same Clock        | 0            | NA     | FDRE/C/issue_dst_tag[3] | clk               | clk             | None      | None-None     | 0            | 0                | 0             | 0       | 0           | 0          | 0          | FDRE/C                    | issue_dst_tag[3]        | issue_dst_tag_reg[3]/C | issue_dst_tag[3] |
+| Path #5  | 5.000       | 1.097      | 0.393(36%)  | 0.704(64%) | -0.704     | 2.664 | 0.035             | Safely Timed       | Same Clock        | 0            | NA     | FDRE/C/issue_dst_tag[4] | clk               | clk             | None      | None-None     | 0            | 0                | 0             | 0       | 0           | 0          | 0          | FDRE/C                    | issue_dst_tag[4]        | issue_dst_tag_reg[4]/C | issue_dst_tag[4] |
+| Path #6  | 5.000       | 1.097      | 0.393(36%)  | 0.704(64%) | -0.704     | 2.664 | 0.035             | Safely Timed       | Same Clock        | 0            | NA     | FDRE/C/issue_dst_tag[5] | clk               | clk             | None      | None-None     | 0            | 0                | 0             | 0       | 0           | 0          | 0          | FDRE/C                    | issue_dst_tag[5]        | issue_dst_tag_reg[5]/C | issue_dst_tag[5] |
+| Path #7  | 5.000       | 1.097      | 0.393(36%)  | 0.704(64%) | -0.704     | 2.664 | 0.035             | Safely Timed       | Same Clock        | 0            | NA     | FDRE/C/issue_dst_tag[7] | clk               | clk             | None      | None-None     | 0            | 0                | 0             | 0       | 0           | 0          | 0          | FDRE/C                    | issue_dst_tag[7]        | issue_dst_tag_reg[7]/C | issue_dst_tag[7] |
+| Path #8  | 5.000       | 1.097      | 0.393(36%)  | 0.704(64%) | -0.704     | 2.664 | 0.035             | Safely Timed       | Same Clock        | 0            | NA     | FDRE/C/issue_fu[0]      | clk               | clk             | None      | None-None     | 0            | 0                | 0             | 0       | 0           | 0          | 0          | FDRE/C                    | issue_fu[0]             | issue_fu_reg[0]/C      | issue_fu[0]      |
+| Path #9  | 5.000       | 1.097      | 0.393(36%)  | 0.704(64%) | -0.704     | 2.664 | 0.035             | Safely Timed       | Same Clock        | 0            | NA     | FDRE/C/issue_index[0]   | clk               | clk             | None      | None-None     | 0            | 0                | 0             | 0       | 0           | 0          | 0          | FDRE/C                    | issue_index[0]          | issue_index_reg[0]/C   | issue_index[0]   |
+| Path #10 | 5.000       | 1.097      | 0.393(36%)  | 0.704(64%) | -0.704     | 2.664 | 0.035             | Safely Timed       | Same Clock        | 0            | NA     | FDRE/C/issue_index[2]   | clk               | clk             | None      | None-None     | 0            | 0                | 0             | 0       | 0           | 0          | 0          | FDRE/C                    | issue_index[2]          | issue_index_reg[2]/C   | issue_index[2]   |
++----------+-------------+------------+-------------+------------+------------+-------+-------------------+--------------------+-------------------+--------------+--------+-------------------------+-------------------+-----------------+-----------+---------------+--------------+------------------+---------------+---------+-------------+------------+------------+---------------------------+-------------------------+------------------------+------------------+
+* Bounding box calculated as % of dimensions for the target device (244, 400)
+
+
+2. Placer Final Level Congestion Reporting
+------------------------------------------
+
++-----------+------+-------+------------+--------+---------------+---------------+-----+--------+------+------+------+-----+-------+-----+------------+
+| Direction | Type | Level | Congestion | Window | Combined LUTs | Avg LUT Input | LUT | LUTRAM | Flop | MUXF | RAMB | DSP | CARRY | SRL | Cell Names |
++-----------+------+-------+------------+--------+---------------+---------------+-----+--------+------+------+------+-----+-------+-----+------------+
+* No congestion windows are found above level 5
+
+
+3. Initial Estimated Router Congestion Reporting
+------------------------------------------------
+
++-----------+------+-------+------------------+--------+---------------+---------------+-----+--------+------+------+------+-----+-------+-----+------------+
+| Direction | Type | Level | Percentage Tiles | Window | Combined LUTs | Avg LUT Input | LUT | LUTRAM | Flop | MUXF | RAMB | DSP | CARRY | SRL | Cell Names |
++-----------+------+-------+------------------+--------+---------------+---------------+-----+--------+------+------+------+-----+-------+-----+------------+
+* No router congested regions found.
+** No initial estimated congestion windows are found above level 5
+
+
+4. SLR Net Crossing Reporting
+-----------------------------
+
++------------+-----------------------------+
+| Cell Names | Number of Nets crossing SLR |
++------------+-----------------------------+
+* The current part is not an SSI device
+
+

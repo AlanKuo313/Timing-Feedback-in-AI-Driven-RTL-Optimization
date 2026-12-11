@@ -1,0 +1,31 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2023.1 (lin64) Build 3865809 Sun May  7 15:04:56 MDT 2023
+| Date         : Fri Dec 11 01:00:16 2026
+| Host         : n01-zeus.olympus.ece.tamu.edu running 64-bit Red Hat Enterprise Linux release 8.10 (Ootpa)
+| Command      : report_high_fanout_nets -file /home/grads/s/sanjaysampath/ai_chip_design/Timing-Feedback-in-AI-Driven-RTL-Optimization/rtl/issue_select/C/high_fanout.txt -format text -name high_fanout_nets_1
+| Design       : issue_select
+| Device       : xc7a100t
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+High Fan-out Nets Information
+
+1. Summary
+----------
+
++--------------------------+--------+-------------+
+| Net Name                 | Fanout | Driver Type |
++--------------------------+--------+-------------+
+| eligible_3043_out        |    153 | LUT4        |
+| issue_dst_tag[7]_i_9_n_0 |    146 | LUT5        |
+| eligible_12              |     90 | LUT4        |
+| eligible_2028_out        |     90 | LUT4        |
+| eligible_21              |     90 | LUT4        |
+| eligible_24              |     90 | LUT4        |
+| eligible_11              |     89 | LUT4        |
+| eligible_13              |     89 | LUT4        |
+| eligible_14              |     89 | LUT4        |
+| eligible_15              |     89 | LUT4        |
++--------------------------+--------+-------------+
+
+
